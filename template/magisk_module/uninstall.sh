@@ -1,1 +1,1 @@
-rm -rf /data/local/tmp/libsec
+rm -rf /data/maka/libsec

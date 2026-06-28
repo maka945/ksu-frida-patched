@@ -184,7 +184,7 @@ static void inject_libs(target_config const &cfg, pid_t pid) {
 }
 
 bool check_and_inject(std::string const &app_name) {
-    std::string module_dir = std::string("/data/local/tmp/libsec");
+    std::string module_dir = std::string("/data/maka/libsec");
 
     std::optional<target_config> cfg = load_config(module_dir, app_name);
     if (!cfg.has_value()) {

@@ -7,7 +7,7 @@
             "kernel_assisted_evasion": false,
             "injected_libraries": [
                 {
-                    "path": "/data/local/tmp/libsec/libsecmon.so"
+                    "path": "/data/maka/libsec/libsecmon.so"
                 }
             ],
             "child_gating": {
@@ -15,7 +15,7 @@
                 "mode": "freeze",
                 "injected_libraries" : [
                     {
-                        "path": "/data/local/tmp/libsec/libsecmon-child.so"
+                        "path": "/data/maka/libsec/libsecmon-child.so"
                     }
                 ]
             }

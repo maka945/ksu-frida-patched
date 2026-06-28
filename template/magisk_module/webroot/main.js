@@ -1,5 +1,5 @@
-const CONFIG_PATH = "/data/local/tmp/libsec/config.json";
-const GADGET_CONFIG_PATH = "/data/local/tmp/libsec/libsecmon.config.so";
+const CONFIG_PATH = "/data/maka/libsec/config.json";
+const GADGET_CONFIG_PATH = "/data/maka/libsec/libsecmon.config.so";
 
 let config = { targets: [] };
 let allApps = [];

@@ -2,7 +2,7 @@ SKIPUNZIP=1
 
 MODULE_ID=@MODULE_ID@
 
-TMP_MODULE_DIR=/data/local/tmp/libsec
+TMP_MODULE_DIR=/data/maka/libsec
 
 if [ "$ARCH" != "arm" ] && [ "$ARCH" != "arm64" ] && [ "$ARCH" != "x86" ] && [ "$ARCH" != "x64" ]; then
   abort "! Unsupported platform: $ARCH"
